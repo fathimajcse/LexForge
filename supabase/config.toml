@@ -1,0 +1,4 @@
+project_id = "lexforge"
+
+[functions.gemini-analyze]
+verify_jwt = true
